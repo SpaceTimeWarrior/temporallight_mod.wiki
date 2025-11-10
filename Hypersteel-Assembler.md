@@ -31,7 +31,7 @@ Recipe Format
 > 
 > CCC
 
-C = 3x3 crafting grid, F is input Fuel slot, O = the output symbol
+C = 3x3 crafting grid, F = input Fuel slot, O = the output symbol
 min signal/max signal = optional values that determine what signal is required. if blank for min means signal of 1 to max and if blank for max is that there is no upper bound for vanilla(internally it is bounded to 20). if "" are used in recipes with open slots on the left side
 
 known Recipes
