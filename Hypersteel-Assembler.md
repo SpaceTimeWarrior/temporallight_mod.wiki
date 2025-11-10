@@ -16,7 +16,7 @@ Crafting table
 > 
 > XRX
 
-X = [[Hypersteel Ingot]] ,  # = [[Magiwood Plank]] R= Redstone comparator
+X = [[Hypersteel Ingot]] ,  # = [[Magiwood Plank]] R= Redstone comparator ([[Redstone Hypercoil]] 1.7.10 post recipe fix)
 
 H = [[Hypersteel Assembler]] x1
 
