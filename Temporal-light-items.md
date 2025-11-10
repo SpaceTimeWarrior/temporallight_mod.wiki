@@ -21,6 +21,7 @@ Crystal Essence
 * [[Life Crystal Essence]]
 
 Infused materials
+
 [[Electric Crystal Infused Diamond]]
 
 Legendary Items
