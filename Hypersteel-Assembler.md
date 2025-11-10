@@ -38,7 +38,9 @@ known Recipes
 Coal to diamond
 
 > " C "<-C<-5,
+> 
 > "CBC"->D
+> 
 > " C "
 
 C = coal, B = Coal block, D = Diamond
@@ -46,7 +48,9 @@ C = coal, B = Coal block, D = Diamond
 1.7.10 only- nether star crafting
 
 > qgq<-R<-8,10
+> 
 > GEG->N
+> 
 > qbq
 
 q = quartz, g = glowstone , R = Redstone dust , G = Gold ingot E = Enchanting table , b = Blaze rod, N = Nether Star x 2
