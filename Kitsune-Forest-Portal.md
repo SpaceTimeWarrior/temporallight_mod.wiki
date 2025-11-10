@@ -1,5 +1,7 @@
 Block Type: Portal
-Location/dimension linked to [[Kitsune Forest]]
+
+Location/dimension linked to: [[Kitsune Forest]]
+
 Crafting Recipe: 
 
 crafting table
