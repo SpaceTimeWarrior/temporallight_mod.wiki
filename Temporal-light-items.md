@@ -1,15 +1,15 @@
 Materials
 
-* [[Synthetic Time Crystal Shard]]
-* [[Hypersteel Ingot]]
+* [[Synthetic Time Crystal Shard]] ![Texture](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/e83332dfc8f87d309f720d13a94c431cbc3a6ce5/resources/assets/tmpl_lgt/textures/items/synthetictimecrystalshard.png)
+* [[Hypersteel Ingot]] ![texture](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/e83332dfc8f87d309f720d13a94c431cbc3a6ce5/resources/assets/tmpl_lgt/textures/items/hypersteelingot.png)
 * [[Lightsteel Ingot]]
 
 Coils of Wire
 
-* [[Hypersteel Wire]]
-* [[Lightsteel Wire]]
-* [[Redstone Hypercoil]]
-* [[Kitsune Tails]]
+* [[Hypersteel Wire]] ![texture](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/e83332dfc8f87d309f720d13a94c431cbc3a6ce5/resources/assets/tmpl_lgt/textures/items/hypersteelwire.png)
+* [[Lightsteel Wire]] ![texture](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/e83332dfc8f87d309f720d13a94c431cbc3a6ce5/resources/assets/tmpl_lgt/textures/items/lightsteelwire.png)
+* [[Redstone Hypercoil]] ![texture](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/e83332dfc8f87d309f720d13a94c431cbc3a6ce5/resources/assets/tmpl_lgt/textures/items/redstone_hypercoil.png)
+* [[Kitsune Tails]] ![texture](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/e83332dfc8f87d309f720d13a94c431cbc3a6ce5/resources/assets/tmpl_lgt/textures/items/kitsune_tail.png)
 
 Crystal Essence
 
