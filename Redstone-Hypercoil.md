@@ -76,7 +76,9 @@ D = Diamond, R = [[Redstone Hypercoil]], C = [[Electric Crystal Infused Diamond]
 [[Hypersteel Assembler]]
 
 > qrq<-B<-5,
+> 
 > geg-> D
+> 
 > qiq
 
 q = quartz, r = [[Redstone Hypercoil]], g = gold ingot, e = emerald, i = Iron Ingot , D = [[Death Metal]]
