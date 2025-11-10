@@ -32,14 +32,14 @@ Recipe Format
 > CCC
 
 C = 3x3 crafting grid, F is input Fuel slot, O = the output symbol
-min signal/max signal = optional values that determine what signal is required. if blank for min means signal of 1 to max and if blank for max is that there is no upper bound for vanilla(internally it is bounded to 20)
+min signal/max signal = optional values that determine what signal is required. if blank for min means signal of 1 to max and if blank for max is that there is no upper bound for vanilla(internally it is bounded to 20). if "" are used in recipes with open slots on the left side
 
 known Recipes
 Coal to diamond
 
->  C <-C<-5,
-> CBC->D
->  C 
+> " C "<-C<-5,
+> "CBC"->D
+> " C "
 
 C = coal, B = Coal block, D = Diamond
 
@@ -61,11 +61,11 @@ q = quartz, r = [[Redstone Hypercoil]], g = gold ingot, e = emerald, i = Iron In
 
 [[Lightsteel Ingot]] crafting
 
->  H <-N<-1,10
+> " H "<-N<-1,10
 > 
-> HBH->L
+> "HBH"->L
 > 
->  H 
+> " H "
 
 H = [[Hypersteel Ingot]], B = N= netherite ingot(1.16+)/[[Death Metal]](1.7.10) L= [[Lightsteel Ingot]] x1
 
