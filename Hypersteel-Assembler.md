@@ -9,20 +9,26 @@ Obtaining Crafting Recipe:
 Crafting table
 
 > XXX
+> 
 > X#X -> H
+> 
 > XRX
 
 X = [[Hypersteel Ingot]] ,  # = [[Magiwood Plank]] R= Redstone comparator
 
 H = Hypersteel Assembler x1
 
-controls
+controls:
+
 right click - open GUI
+
 crouch + right click -craft
 
 Recipe Format
 > CCC<-F<-min signal, max signal
+> 
 > CCC->O
+> 
 > CCC
 
 C = 3x3 crafting grid, F is input Fuel slot, O = the output symbol
@@ -56,8 +62,11 @@ q = quartz, r = [[Redstone Hypercoil]], g = gold ingot, e = emerald, i = Iron In
 [[Lightsteel Ingot]] crafting
 
 >  H <-N<-1,10
+> 
 > HBH->L
->  H
+> 
+>  H 
+
 H = [[Hypersteel Ingot]], B = N= netherite ingot(1.16+)/[[Death Metal]](1.7.10) L= [[Lightsteel Ingot]] x1
 
 
