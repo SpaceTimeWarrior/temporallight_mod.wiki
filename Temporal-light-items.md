@@ -29,3 +29,6 @@ armor and item tiers
 * [[Hypersteel Item Tier]]
 * [[Lightsteel Item Tier]]
 * [[Other Item Tier]]
+
+Compatabilities
+* [[Baubles]]
