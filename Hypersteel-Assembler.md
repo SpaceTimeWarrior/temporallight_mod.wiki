@@ -1,5 +1,7 @@
 Block Type: Tile Entity-crafter
 
+unpowered texture: ![unpowered texture](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/e83332dfc8f87d309f720d13a94c431cbc3a6ce5/resources/assets/tmpl_lgt/textures/blocks/hypersteelassembler_unpowered.png)  powered texture: ![powered texture](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/e83332dfc8f87d309f720d13a94c431cbc3a6ce5/resources/assets/tmpl_lgt/textures/blocks/hypersteelassembler.png)
+
 Input/output: Redstone signal input,1 fuel slot, 9 input slots, 1 output slot
 
 Additional Hazard: Lightning on craft
