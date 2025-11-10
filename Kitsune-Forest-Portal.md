@@ -5,7 +5,9 @@ Crafting Recipe:
 crafting table
 
 > WWW
+> 
 > WMW ->P
+> 
 > WWW
 
 W = wood log
