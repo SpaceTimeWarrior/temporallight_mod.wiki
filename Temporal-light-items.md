@@ -22,7 +22,8 @@ Crystal Essence
 
 Infused materials
 
-[[Electric Crystal Infused Diamond]]
+* [[Electric Crystal Infused Diamond]]
+
 
 Legendary Items
 
