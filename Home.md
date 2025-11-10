@@ -1,4 +1,5 @@
 Welcome to the temporal light mod wiki!
+This wiki is currently under construction
 
 Blocks:[[Temporal light blocks]]
 
