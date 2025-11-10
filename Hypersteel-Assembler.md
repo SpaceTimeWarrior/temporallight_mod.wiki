@@ -18,7 +18,7 @@ Crafting table
 
 X = [[Hypersteel Ingot]] ,  # = [[Magiwood Plank]] R= Redstone comparator
 
-H = Hypersteel Assembler x1
+H = [[Hypersteel Assembler]] x1
 
 controls:
 
@@ -60,7 +60,9 @@ q = quartz, g = glowstone , R = Redstone dust , G = Gold ingot E = Enchanting ta
 1.7.10 only [[Death Metal]] crafting
 
 > qrq<-B<-5,
+> 
 > geg-> D
+> 
 > qiq
 
 q = quartz, r = [[Redstone Hypercoil]], g = gold ingot, e = emerald, i = Iron Ingot , D = [[Death Metal]]
