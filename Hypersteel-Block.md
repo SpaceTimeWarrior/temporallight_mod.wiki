@@ -6,29 +6,11 @@ Recipe to obtain
 
 crafting table
 
-Recipe ![Hypersteel block recipe](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/bc7cf62ceae6d5840039477f9ea3c7f9083191da/wiki%20images/Hypersteel%20Block%20Recipe.PNG)
-
-> HHH
-> 
-> HHH->B
-> 
-> HHH
-
-H = [[Hypersteel Ingot]], B = [[Hypersteel Block]] x1
+ ![Hypersteel block recipe](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/bc7cf62ceae6d5840039477f9ea3c7f9083191da/wiki%20images/Hypersteel%20Block%20Recipe.PNG)
 
 Recipes Used in:
 
-[[Hypersteel Block]] to [[Hypersteel Stairs]]
-
-crafting table
-
-> "H  "
-> 
-> "HH "->S
-> 
-> "HHH"
-
-H = [[Hypersteel Block]], S = [[Hypersteel Stairs]]x4
+ ![hypersteel ingot recipe](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/bc7cf62ceae6d5840039477f9ea3c7f9083191da/wiki%20images/Hypersteel%20Block%20to%20hypersteel%20ingot%20recipe.PNG)
 
 [[Hypersteel Block]] to [[Hypersteel Slab]]
 
