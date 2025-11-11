@@ -6,6 +6,8 @@ Recipe to obtain
 
 crafting table
 
+![Hypersteel block recipe](https://github.com/SpaceTimeWarrior/temporallight_mod/blob/bc7cf62ceae6d5840039477f9ea3c7f9083191da/wiki%20images/Hypersteel%20Block%20Recipe.PNG)
+
 > HHH
 > 
 > HHH->B
